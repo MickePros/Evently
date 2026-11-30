@@ -35,6 +35,7 @@
 
     /* Spacing */
     --spacing-25: 0.25rem;
+    --spacing-75: 0.75rem;
     --spacing-100: 1rem;
     --spacing-150: 1.5rem;
     --spacing-200: 2rem;
@@ -221,10 +222,63 @@ header {
     }
 }
 
+.event-hero {
+    display: flex;
+    justify-content: space-between;
+    margin-block-start: calc(var(--spacing-100) * 4);
+
+    .hero-welcome {
+        max-width: 50%;
+
+        .tagline {
+            display: inline-block;
+            padding: 5px 10px;
+            font-size: var(--spacing-75);
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--purple-800);
+            background-color: var(--purple-200);
+            border-radius: 3px;
+            margin-block-end: calc(var(--spacing-100) * 2);
+        }
+        h2 {
+            font-size: calc(var(--spacing-100) * 4);
+            font-weight: bold;
+        }
+        p {
+            margin-block-start: var(--spacing-100);
+            color: var(--gray-600);
+        }
+        a {
+            display: inline-block;
+            margin-block-start: var(--spacing-100);
+            margin-inline-end: var(--spacing-100);
+        }
+    }
+    .preview-gallery {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: 1fr 1fr;
+        gap: var(--spacing-75);
+
+        img {
+            border-radius: 10px;
+
+            &:first-child {
+                grid-column: 1;
+                grid-row: 1 / 3;
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}
+
+/*** Individual Elements ***/
 .button {
     color: var(--white);
     background-color: var(--purple-600);
-    padding: 10px 20px;
+    padding: 10px 25px;
     border-radius: 5px;
 }
 
@@ -233,7 +287,6 @@ header {
     background-color: var(--white);
     border: 1px solid var(--purple-600);
 }
-
 
 /*** Mobile Styling ***/
 @media (max-width: 768px) {
@@ -252,6 +305,27 @@ header {
             }
             svg.burger {
                 display: block;
+            }
+        }
+    }
+
+    .event-hero {
+        display: block;
+
+        .hero-welcome {
+            max-width: 100%;
+
+            h2 {
+                font-size: var(--spacing-200);
+            }
+        }
+        .preview-gallery {
+            margin-block-start: var(--spacing-200);
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr;
+            
+            img:first-child {
+                grid-row: 1;
             }
         }
     }
