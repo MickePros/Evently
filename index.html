@@ -79,20 +79,26 @@
         
         <section class="event-finder">
             <h3>Hitta rätt evenemang</h3>
-            <form>
-                <label>Sökord</label>
-                <input />
-                <label>Kategori</label>
-                <select>
-                    Alla kategorier
-                    Konsert
-                    Marknad
-                    Workshop
-                    Familj
-                    Sport / Hälsa
-                </select>
-                <label>Datum</label>
-                <input type="date" />
+            <form action="" method="get">
+                <div>
+                    <label for="event-search">Sökord</label>
+                    <input name="event-search" id="event-search" type="text" placeholder="Sök på t.ex. konsert, yoga..." />
+                </div>
+                <div>
+                    <label for="event-category">Kategori</label>
+                    <select name="event-category" id="event-category">
+                        <option value="">Alla kategorier</option>
+                        <option value="music">Konsert</option>
+                        <option value="fair">Marknad</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="family">Familj</option>
+                        <option value="sport">Sport / Hälsa</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="event-date">Datum</label>
+                    <input name="event-date" id="event-date" type="date" />
+                </div>
                 <submit class="button">Sök evenemang</submit>
             </form>
         </section>

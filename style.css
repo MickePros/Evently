@@ -274,6 +274,40 @@ header {
     }
 }
 
+.event-finder {
+    background-color: var(--purple-200);
+    margin-block: 40px;
+    padding-block: 30px;
+
+    form {
+        display: flex;
+        gap: 1.5rem;
+        margin-block-start:20px;
+        align-items:end;
+        justify-content: space-between;
+
+        div {
+            flex: 1;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-block: 5px;
+        }
+        input,
+        select {
+            width: 100%;
+            padding: 5px;
+            border: 1px solid var(--gray-300);
+            border-radius: 5px;
+        }
+    }
+    h3 {
+        font-size: var(--spacing-150);
+        font-weight: bold;
+    }
+}
+
 /*** Individual Elements ***/
 .button {
     color: var(--white);
@@ -327,6 +361,24 @@ header {
             img:first-child {
                 grid-row: 1;
             }
+        }
+    }
+
+    .event-finder {
+        padding-inline: 40px;
+
+        form {
+            display: block;
+        }
+        
+        h3 {
+            font-size: 1.25rem;
+        }
+
+        submit {
+            margin-block-start: 20px;
+            text-align: center;
+            display: block;
         }
     }
 }
