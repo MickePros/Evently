@@ -37,6 +37,7 @@
     --spacing-25: 0.25rem;
     --spacing-75: 0.75rem;
     --spacing-100: 1rem;
+    --spacing-125: 1.25rem;
     --spacing-150: 1.5rem;
     --spacing-200: 2rem;
 }
@@ -405,7 +406,7 @@ header {
 
                 .event-name {
                     font-weight: bold;
-                    font-size: 1.25rem;
+                    font-size: var(--spacing-125);
                     margin-block-end: 10px;
                 }
 
@@ -418,6 +419,40 @@ header {
                 box-shadow: 5px 5px 5px var(--gray-300);
             }
         }
+    }
+}
+
+.event-highligts {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--mint-50);
+    gap: 5rem;
+    padding: 20px;
+
+    .icon {
+        min-width: 70px;
+        min-height: 70px;
+        margin: 30px;
+        border-radius: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--mint-200);
+
+        svg {
+            width: 35px;
+            height: 35px;
+        }
+    }
+
+    &> div {
+        display: flex;
+        align-items: center;
+    }
+    
+    h5 {
+        font-size: var(--spacing-150);
+        font-weight: bold;
     }
 }
 
@@ -485,7 +520,7 @@ header {
         }
         
         h3 {
-            font-size: 1.25rem;
+            font-size: var(--spacing-125);
         }
 
         submit {
@@ -508,5 +543,27 @@ header {
         .event-grid {
             grid-template-columns: 1fr;
         }
-    } 
+    }
+
+    .event-highligts {
+        display: block;
+        padding-block: 30px;
+
+        .icon {
+            max-width: 70px;
+            margin: 20px auto;
+        }
+
+        &> div {
+            display: block;
+            text-align: center;
+            margin-block: 40px;
+        }
+    
+        h5 {
+            font-size: var(--spacing-125);
+            font-weight: bold;
+            margin-block-end: 10px;
+        }
+    }
 }
