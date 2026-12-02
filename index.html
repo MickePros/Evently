@@ -15,6 +15,9 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">
+        Hoppa till huvudinnehållet
+    </a>
     <!-- Header -->
     <header>
         <div class="logo">
@@ -27,7 +30,7 @@
             <h1>Evently</h1>
         </div>
 
-        <nav>
+        <nav aria-label="main-navigation">
             <ul>
                 <li><a aria-current="page" href="#">Hem</a></li>
                 <li><a href="#">Evenemang</a></li>
@@ -39,7 +42,6 @@
 
         <section class="header-utils">
             <div class="search">
-                <input type="text" /> <!-- If time, make this into an expanding search input -->
                 <!-- spyglass icon -->
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -61,31 +63,31 @@
 
 
     <!-- Main content -->
-    <main>
-        <section class="event-hero">
+    <main id="main-content">
+        <section class="event-hero" aria-labelledby="evently-welcome">
             <div class="hero-welcome">
                 <span class="tagline">Upptäck. Upplev. Minns.</span>
-                <h2>Hitta lokala evenemang du kommer älska</h2>
+                <h2 id="evently-welcome">Hitta lokala evenemang du kommer älska</h2>
                 <p>Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
                 <a class="button" href="#">Utforska evenemang</a>
                 <a class="button secondary" href="#">Se helgens tips</a>
             </div>
             <div class="preview-gallery">
                 <figure>
-                    <img src="https://picsum.photos/id/158/300" />
+                    <img src="https://picsum.photos/id/158/300" alt="Publikhav på en rockkonsert" />
                 </figure>
                 <figure>
-                    <img src="https://picsum.photos/id/195/300" />
+                    <img src="https://picsum.photos/id/195/300" alt="Gå gata med lampsträngar ovanför" />
                 </figure>
                 <figure>
-                    <img src="https://picsum.photos/id/250/300" />
+                    <img src="https://picsum.photos/id/250/300" alt="Bild på en vintage kamera" />
                 </figure>
             </div>
         </section>
         
-        <section class="event-finder">
+        <section class="event-finder" aria-labelledby="event-finder-title">
             <div class="event-finder-wrapper">
-                <h3>Hitta rätt evenemang</h3>
+                <h3 id="event-finder-title">Hitta rätt evenemang</h3>
                 <form action="" method="get">
                     <div>
                         <label for="event-search">Sökord</label>
@@ -106,139 +108,152 @@
                         <label for="event-date">Datum</label>
                         <input name="event-date" id="event-date" type="date" />
                     </div>
-                    <submit class="button">Sök evenemang</submit>
+                    <button type="submit" class="button">Sök evenemang</button>
+                    <!-- Jag behövde googla varför min submit tag inte fick element färg i css'en *facepalm* -->
                 </form>
             </div>
         </section>
 
-        <section class="event-gallery">
-            <h4>Populära evenemang</h4>
+        <section class="event-gallery" aria-labelledby="popular-events">
+            <h4 id="popular-events">Populära evenemang</h4>
             <a href="#">Se alla evenemang</a>
             <div class="event-grid">
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/452/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="music">Konsert</span>
-                        <span class="event-date">24 maj</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Indie Night med Nova Sun</p>
-                        <span class="event-location">Pustervik, Göteborg</span>
-                    </div>
-                </div>
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/322/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="fair">Marknad</span>
-                        <span class="event-date">25 maj</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Vårmarknad i Slottsskogen</p>
-                        <span class="event-location">Slottsskogen, Göteborg</span>
-                    </div>
-                </div>
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/137/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="workshop">Workshop</span>
-                        <span class="event-date">27 maj</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Keramikkurs för nybörjare</p>
-                        <span class="event-location">Studio Lera, Göteborg</span>
-                    </div>
-                </div>
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/117/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="family">Familj</span>
-                        <span class="event-date">31 maj</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Barnteater: Den lilla sjöjungfrun</p>
-                        <span class="event-location">Folkteatern, Göteborg</span>
-                    </div>
-                </div>
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/173/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="sport">Sport</span>
-                        <span class="event-date">1 juni</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Morgonlöpning & frukost</p>
-                        <span class="event-location">Slottsskogen, Göteborg</span>
-                    </div>
-                </div>
-                <div class="event">
-                    <figure>
-                        <img src="https://picsum.photos/id/145/300/170" />
-                        <!-- heart icon -->
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-                            </path>
-                        </svg>
-                    </figure>
-                    <div class="event-meta">
-                        <span class="event-tag" data-attr="music">Konsert</span>
-                        <span class="event-date">3 juni</span>
-                    </div>
-                    <div class="event-info">
-                        <p class="event-name">Jazzkväll på Vasateatern</p>
-                        <span class="event-location">Vasateatern, Göteborg</span>
-                    </div>
-                </div>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/452/300/170" alt="Publik på en konsert" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="music">Konsert</span>
+                            <span class="event-date">24 maj</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Indie Night med Nova Sun</p>
+                            <span class="event-location">Pustervik, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/322/300/170" alt="En trång men mysig gränd" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="fair">Marknad</span>
+                            <span class="event-date">25 maj</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Vårmarknad i Slottsskogen</p>
+                            <span class="event-location">Slottsskogen, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/137/300/170" alt="Ett rör sett från insidan" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="workshop">Workshop</span>
+                            <span class="event-date">27 maj</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Keramikkurs för nybörjare</p>
+                            <span class="event-location">Studio Lera, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/117/300/170" alt="En musik sceen sedd från publiken" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="family">Familj</span>
+                            <span class="event-date">31 maj</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Barnteater: Den lilla sjöjungfrun</p>
+                            <span class="event-location">Folkteatern, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/173/300/170" alt="Man löper mot horisonten" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="sport">Sport</span>
+                            <span class="event-date">1 juni</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Morgonlöpning & frukost</p>
+                            <span class="event-location">Slottsskogen, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
+                <a href="#">
+                    <article class="event">
+                        <figure>
+                            <img src="https://picsum.photos/id/145/300/170" alt="Guitarrhuvud med strängar" />
+                            <!-- heart icon -->
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                        </figure>
+                        <div class="event-meta">
+                            <span class="event-tag" data-attr="music">Konsert</span>
+                            <span class="event-date">3 juni</span>
+                        </div>
+                        <div class="event-info">
+                            <p class="event-name">Jazzkväll på Vasateatern</p>
+                            <span class="event-location">Vasateatern, Göteborg</span>
+                        </div>
+                    </article>
+                </a>
             </div>
         </section>
 
-        <section class="event-highlights">
+        <section class="event-highlights" aria-label="Perks of evently">
             <div class="event-highlights-wrapper">
                 <div>
                     <div class="icon">
@@ -293,7 +308,7 @@
     <!-- Footer -->
     <footer>
         <div class="footer-wrapper">
-            <div>
+            <div aria-label="footer-socials">
                 <!-- logo icon -->
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true">
@@ -335,23 +350,24 @@
                 </div>
             </div>
 
-            <section class="footer-links">
+            <section class="footer-links" aria-label="footer-links">
+                <!-- Tydligen finns det bara h1-h6 så mina h7'or fick inte element färg i css'en, Jag har säkert överanvänt headings, men det är så många rubriker i designen och alla med olika storlekar. -->
                 <ul class="links-explore">
-                    <li><h7>Utforska</h7></li>
+                    <li><h6>Utforska</h7></li>
                     <li><a href="#">Alla evenemang</a></li>
                     <li><a href="#">Kategorier</a></li>
                     <li><a href="#">Helgens tips</a></li>
                     <li><a href="#">Populära</a></li>
                 </ul>
                 <ul class="links-about">
-                    <li><h7>Om Evently</h7></li>
+                    <li><h6>Om Evently</h7></li>
                     <li><a href="#">Om oss</a></li>
                     <li><a href="#">För arrangörer</a></li>
                     <li><a href="#">Vanliga frågor</a></li>
                     <li><a href="#">Nyheter</a></li>
                 </ul>
                 <ul class="contact-info">
-                    <li><h7>Kontakt</h7></li>
+                    <li><h6>Kontakt</h7></li>
                     <li><span>info@evently.se</span></li>
                     <li><span>031-123 45 67</span></li>
                     <li>
