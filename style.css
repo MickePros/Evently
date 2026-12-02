@@ -5,26 +5,27 @@
 
     /* Brand Colors */
     --purple-100: oklch(95.6% 0.028 282);
-    --purple-200: oklch(91.7% 0.049 281);
+    --purple-200: light-dark(oklch(91.7% 0.049 281), oklch(28.502% 0.00003 271.152));
     --purple-400: oklch(65.382% 0.18828 279.856);
     --purple-600: oklch(51.52% 0.2801 282.26);
-    --purple-800: oklch(33.8% 0.24 285);
+    --purple-800: light-dark(oklch(33.8% 0.24 285), oklch(51.52% 0.2801 282.26));
     --indigo-100: oklch(94.5% 0.015 264);
     --indigo-800: oklch(23.418% 0.045 273.185);
 
     /* Neutral Colors */
     --gray-50: oklch(98.53% 0.0076 250.77);
-    --gray-100: oklch(96.5% 0.01 250);
+    --gray-100: light-dark(oklch(96.5% 0.01 250), oklch(44.51% 0.0304 257.65));
     --gray-300: oklch(85.82% 0.0156 254.4);
     --gray-400: oklch(70.12% 0.019 252.3);
-    --gray-600: oklch(44.51% 0.0304 257.65);
-    --gray-900: oklch(18.23% 0.0298 274.65);
-    --gray-950: oklch(18.23% 0.0298 274.65);
+    --gray-600: light-dark(oklch(44.51% 0.0304 257.65), oklch(70.12% 0.019 252.3));
+    --gray-900: light-dark(oklch(18.23% 0.0298 274.65), oklch(93.705% 0.00011 271.152));
+    --gray-950: light-dark(oklch(18.23% 0.0298 274.65), oklch(93.705% 0.00011 271.152));
+    --black: light-dark(oklch(0% 0 0), oklch(93.705% 0.00011 271.152));
     --white: oklch(100% 0 0);
 
     /* Utility Colors */
-    --mint-50: oklch(97.5% 0.015 165);
-    --mint-200: oklch(92% 0.035 165);
+    --mint-50: light-dark(oklch(97.5% 0.015 165), oklch(27.42% 0.08585 141.499));
+    --mint-200: light-dark(oklch(92% 0.035 165), oklch(39.213% 0.12513 142.396));
     --emerald-100: oklch(95.9% 0.04 144);
     --emerald-800: oklch(52.71% 0.1654 142.1);
     --orange-100: oklch(96.8% 0.05 90);
@@ -74,7 +75,7 @@ ul {
 
 
 html {
-    /* color-scheme: dark light; */
+    color-scheme: light dark;
 }
 
 /*** Global/base styles ***/
@@ -508,7 +509,7 @@ footer {
             width: 30%;
 
             h6 {
-                color: var(--gray-100);
+                color: var(--gray-300);
                 display: inline-block;
                 font-weight: bold;
                 font-size: var(--spacing-150);
@@ -543,7 +544,7 @@ footer {
             }
 
             h6 {
-                color: var(--gray-100);
+                color: var(--gray-300);
                 text-transform: uppercase;
             }
         }
@@ -555,6 +556,7 @@ footer {
     color: var(--white);
     background-color: var(--purple-600);
     padding: 10px 25px;
+    border:1px solid var(--purple-800);
     border-radius: 5px;
 }
 
