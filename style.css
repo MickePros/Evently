@@ -366,7 +366,7 @@ header {
 
     &> a {
         font-weight: bold;
-        color: var(--purple-600);
+        color: light-dark(var(--purple-600), oklch(58.865% 0.24135 288.978));
         justify-self: end;
 
         &::after {
