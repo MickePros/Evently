@@ -1,4 +1,11 @@
 :root {
+    /* Custom Properties */
+    @property --event-i {
+        syntax: "<integer>";
+        inherits: true;
+        initial-value: 0;
+    }
+
     /* Fonts */
     --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
     --font-poppins: 'Poppins', system-ui, -apple-system, sans-serif;
@@ -257,7 +264,7 @@ header {
             font-weight: bold;
             text-transform: uppercase;
             color: var(--purple-800);
-            background-color: var(--purple-200);
+            background-color: oklch(91.7% 0.049 281);
             border-radius: 3px;
             margin-block-end: calc(var(--spacing-100) * 2);
         }
@@ -367,12 +374,24 @@ header {
         grid-template-columns: 1fr 1fr 1fr;
         gap: 1rem;
 
+        a {
+            --event-i: sibling-index();
+            animation: fade-in 1s backwards;
+            animation-delay: calc((var(--event-i) - 1) * 1500ms);
+
+            .event > * {
+                animation: fade-in 1s backwards;
+                animation-delay: calc((var(--event-i) - 1) * 1500ms + sibling-index() * 1200ms);
+            }
+        }
+
         .event {
             border: 1px solid var(--gray-300);
             border-radius: 10px;
             overflow: hidden;
             box-shadow: 5px 5px 5px var(--gray-100);
             
+
             figure {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
@@ -404,7 +423,7 @@ header {
                     padding: 5px 10px;
     
                     &[data-attr="music"] {
-                        background-color: var(--purple-200);
+                        background-color: oklch(91.7% 0.049 281);
                         color: var(--purple-800);
                     }
                     &[data-attr="fair"] {
